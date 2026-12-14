@@ -27,8 +27,7 @@
 ## What is Aither?
 
 Aither runs large language models **entirely on your device** — no cloud account, no
-data leaving your machine. It ships an OpenAI-compatible local API
-(`http://localhost:1337/v1`) so coding agents and tools can use your local models,
+data leaving your machine. It ships an OpenAI-compatible local API so coding agents and tools can use your local models,
 and it manages the inference engines (llama.cpp and friends) for you: downloads,
 updates, model hub, and chat.
 
